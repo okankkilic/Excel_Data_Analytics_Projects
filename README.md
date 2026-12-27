@@ -89,7 +89,7 @@ IF(
 
 **📉 Dashboard Implementation**
 
-![Salary Dashboard Job Title](Resources/Images/Salary_Dashboard_Job_Title.gif)
+![Salary Dashboard Job Type](Resources/Images/Salary_Dashboard_Job_Type.gif)
 
 ![Salary Dashboard Job Title Details](Resources/Images/Salary_Dashboard_JobTitle.png)
 
@@ -118,6 +118,8 @@ IF(
   - 🎯 Users can select from predefined options.
   - 🚫 Invalid or inconsistent inputs are prevented.
   - 👥 Dashboard usability and filtering flexibility are improved.
+    
+![Salary Dashboard Job Title](Resources/Images/Salary_Dashboard_Job_Title.gif)
 
 ## Conclusion
 
