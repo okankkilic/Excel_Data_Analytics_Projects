@@ -64,7 +64,7 @@ The dataset is included in the repository under the [Resources/Datasets](Resourc
 
 ### 🧮 Formulas and Functions
 
-#### 💰 Median Salary by Job Titles
+#### 💰 Median Salary by Job Title
 
 ```excel
 =MEDIAN(
@@ -93,14 +93,14 @@ IF(
 
 ![Salary Dashboard Job Title Details](Resources/Images/Salary_Dashboard_JobTitle.png)
 
-#### ⏰ Count of Job Schedule Type
+#### ⏰ Filtered Job Schedule Types
 
 ```excel
 =FILTER(I2#;(NOT(ISNUMBER(SEARCH("and";I2#))))*(I2#<>0))
 ```
 
-- 🔍 **Dynamic List Generation:** Uses the `FILTER()` function to exclude entries containing "and" or commas, as well as zero values.
-- **🔢 Formula Purpose:** Generates a filtered list of valid job schedule types to be used in the dashboard.
+- 🔍 **Dynamic List Generation:** Uses the `FILTER()` function to exclude entries containing "and" and remove zero values.
+- **🔢 Formula Purpose:** Generates a filtered list of job schedule types for use in the dashboard dropdown selections.
 
 **🍽️ Background Table**
 
