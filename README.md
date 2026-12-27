@@ -10,7 +10,7 @@ The project focuses on analyzing real-world data science job information using M
 
 ### Dashboard File
 
-My completed dashboard is available in [Salary_Dashboard.xlsx](Salary_Dashboard_Platform.xlsx).
+My completed dashboard is available in [Salary_Dashboard.xlsx](Project_1-Dashboard/Salary_Dashboard_Platform.xlsx).
 
 ### Excel Skills Used
 
